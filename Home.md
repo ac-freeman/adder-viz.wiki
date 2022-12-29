@@ -1,1 +1,1 @@
-Welcome to the adder-viz wiki!
+Welcome to the adder-viz wiki! This is a work-in-progress, but I plan to put lots of information on what ADΔER is, why I think it's important, what this program does, and how it works. This will also be the landing page for info on the [ADΔER codec](https://github.com/ac-freeman/adder-codec-rs).
